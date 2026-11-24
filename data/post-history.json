@@ -159,10 +159,18 @@
     {
       "id": "b-03",
       "date": "2026-11-21"
+    },
+    {
+      "id": "q-05",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "b-04",
+      "date": "2026-11-24"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1347,6 +1355,70 @@
           "sourceUrl": null,
           "file": "generated/2026-11-21T03-21-01-945Z/card-2-dark.png",
           "suggestedCaption": "\"The campaigns that keep performing are the ones that never stop making new creative.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-11-24T03-22-39-183Z",
+      "createdAt": "2026-11-24T03:22:41.254Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-05",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "In the modern world of business, it is useless to be a creative, original thinker unless you can also sell what you create.",
+          "author": "David Ogilvy",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-24T03-22-39-183Z/card-1-light.png",
+          "suggestedCaption": "\"In the modern world of business, it is useless to be a creative, original thinker unless you can also sell what you create.\" — David Ogilvy"
+        },
+        {
+          "itemId": "q-05",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "In the modern world of business, it is useless to be a creative, original thinker unless you can also sell what you create.",
+          "author": "David Ogilvy",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-24T03-22-39-183Z/card-1-dark.png",
+          "suggestedCaption": "\"In the modern world of business, it is useless to be a creative, original thinker unless you can also sell what you create.\" — David Ogilvy"
+        },
+        {
+          "itemId": "b-04",
+          "theme": "format-innovation",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "The best-performing ad on the web usually started life as a social post — built for a feed, and built to be seen.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-24T03-22-39-183Z/card-2-light.png",
+          "suggestedCaption": "\"The best-performing ad on the web usually started life as a social post — built for a feed, and built to be seen.\" — Spaceback"
+        },
+        {
+          "itemId": "b-04",
+          "theme": "format-innovation",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "The best-performing ad on the web usually started life as a social post — built for a feed, and built to be seen.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-24T03-22-39-183Z/card-2-dark.png",
+          "suggestedCaption": "\"The best-performing ad on the web usually started life as a social post — built for a feed, and built to be seen.\" — Spaceback"
         }
       ]
     }
