@@ -167,10 +167,18 @@
     {
       "id": "b-04",
       "date": "2026-11-24"
+    },
+    {
+      "id": "q-06",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "b-05",
+      "date": "2026-11-27"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1419,6 +1427,70 @@
           "sourceUrl": null,
           "file": "generated/2026-11-24T03-22-39-183Z/card-2-dark.png",
           "suggestedCaption": "\"The best-performing ad on the web usually started life as a social post — built for a feed, and built to be seen.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-11-27T03-24-37-068Z",
+      "createdAt": "2026-11-27T03:24:39.272Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-06",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.",
+          "author": "Leo Burnett",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-27T03-24-37-068Z/card-1-light.png",
+          "suggestedCaption": "\"Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.\" — Leo Burnett"
+        },
+        {
+          "itemId": "q-06",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.",
+          "author": "Leo Burnett",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-27T03-24-37-068Z/card-1-dark.png",
+          "suggestedCaption": "\"Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.\" — Leo Burnett"
+        },
+        {
+          "itemId": "b-05",
+          "theme": "format-innovation",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "Interactive doesn't mean more creative work — it means your existing creative works even harder for you.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-27T03-24-37-068Z/card-2-light.png",
+          "suggestedCaption": "\"Interactive doesn't mean more creative work — it means your existing creative works even harder for you.\" — Spaceback"
+        },
+        {
+          "itemId": "b-05",
+          "theme": "format-innovation",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Interactive doesn't mean more creative work — it means your existing creative works even harder for you.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-11-27T03-24-37-068Z/card-2-dark.png",
+          "suggestedCaption": "\"Interactive doesn't mean more creative work — it means your existing creative works even harder for you.\" — Spaceback"
         }
       ]
     }
