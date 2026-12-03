@@ -183,10 +183,18 @@
     {
       "id": "b-06",
       "date": "2026-11-30"
+    },
+    {
+      "id": "f-01",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "c-01",
+      "date": "2026-12-03"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1563,6 +1571,70 @@
           "sourceUrl": null,
           "file": "generated/2026-11-30T03-26-37-273Z/card-2-dark.png",
           "suggestedCaption": "\"People already trust the look of a social post — that trust is exactly what a social-native ad gets to borrow.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-03T03-30-16-689Z",
+      "createdAt": "2026-12-03T03:30:18.892Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "f-01",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "Creative quality and messaging drive 49% of a brand's sales lift from advertising, more than targeting, reach, and media buying combined.",
+          "author": null,
+          "source": "Nielsen Catalina Solutions, \"Five Keys to Advertising Effectiveness\"",
+          "sourceUrl": "https://info.ncsolutions.com/hubfs/2023%20Five%20Keys%20to%20Advertising%20Effectiveness/NCS_Five_Keys_to_Advertising_Effectiveness_E-Book_08-23.pdf",
+          "file": "generated/2026-12-03T03-30-16-689Z/card-1-light.png",
+          "suggestedCaption": "Creative quality and messaging drive 49% of a brand's sales lift from advertising, more than targeting, reach, and media buying combined. (Source: Nielsen Catalina Solutions, \"Five Keys to Advertising Effectiveness\")"
+        },
+        {
+          "itemId": "f-01",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Creative quality and messaging drive 49% of a brand's sales lift from advertising, more than targeting, reach, and media buying combined.",
+          "author": null,
+          "source": "Nielsen Catalina Solutions, \"Five Keys to Advertising Effectiveness\"",
+          "sourceUrl": "https://info.ncsolutions.com/hubfs/2023%20Five%20Keys%20to%20Advertising%20Effectiveness/NCS_Five_Keys_to_Advertising_Effectiveness_E-Book_08-23.pdf",
+          "file": "generated/2026-12-03T03-30-16-689Z/card-1-dark.png",
+          "suggestedCaption": "Creative quality and messaging drive 49% of a brand's sales lift from advertising, more than targeting, reach, and media buying combined. (Source: Nielsen Catalina Solutions, \"Five Keys to Advertising Effectiveness\")"
+        },
+        {
+          "itemId": "c-01",
+          "theme": "creativity",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "Great creative doesn't just get noticed — it gets remembered long after the scroll stops.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-03T03-30-16-689Z/card-2-light.png",
+          "suggestedCaption": "\"Great creative doesn't just get noticed — it gets remembered long after the scroll stops.\" — Spaceback"
+        },
+        {
+          "itemId": "c-01",
+          "theme": "creativity",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Great creative doesn't just get noticed — it gets remembered long after the scroll stops.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-03T03-30-16-689Z/card-2-dark.png",
+          "suggestedCaption": "\"Great creative doesn't just get noticed — it gets remembered long after the scroll stops.\" — Spaceback"
         }
       ]
     }
