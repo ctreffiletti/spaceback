@@ -191,10 +191,18 @@
     {
       "id": "c-01",
       "date": "2026-12-03"
+    },
+    {
+      "id": "f-02",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "f-05",
+      "date": "2026-12-06"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1635,6 +1643,70 @@
           "sourceUrl": null,
           "file": "generated/2026-12-03T03-30-16-689Z/card-2-dark.png",
           "suggestedCaption": "\"Great creative doesn't just get noticed — it gets remembered long after the scroll stops.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-06T03-31-24-530Z",
+      "createdAt": "2026-12-06T03:31:26.771Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "f-02",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "For digital campaigns specifically, creative drives 56% of sales lift, compared to just 30% from media factors like targeting and reach.",
+          "author": null,
+          "source": "Nielsen Catalina Solutions",
+          "sourceUrl": "https://info.ncsolutions.com/hubfs/2023%20Five%20Keys%20to%20Advertising%20Effectiveness/NCS_Five_Keys_to_Advertising_Effectiveness_E-Book_08-23.pdf",
+          "file": "generated/2026-12-06T03-31-24-530Z/card-1-light.png",
+          "suggestedCaption": "For digital campaigns specifically, creative drives 56% of sales lift, compared to just 30% from media factors like targeting and reach. (Source: Nielsen Catalina Solutions)"
+        },
+        {
+          "itemId": "f-02",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "For digital campaigns specifically, creative drives 56% of sales lift, compared to just 30% from media factors like targeting and reach.",
+          "author": null,
+          "source": "Nielsen Catalina Solutions",
+          "sourceUrl": "https://info.ncsolutions.com/hubfs/2023%20Five%20Keys%20to%20Advertising%20Effectiveness/NCS_Five_Keys_to_Advertising_Effectiveness_E-Book_08-23.pdf",
+          "file": "generated/2026-12-06T03-31-24-530Z/card-1-dark.png",
+          "suggestedCaption": "For digital campaigns specifically, creative drives 56% of sales lift, compared to just 30% from media factors like targeting and reach. (Source: Nielsen Catalina Solutions)"
+        },
+        {
+          "itemId": "f-05",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "43% of enterprise marketing teams now use AI to generate at least some of their ad creative, up from just 8% two years earlier.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.zocket.com/blog/state-of-ai-ad-creation",
+          "file": "generated/2026-12-06T03-31-24-530Z/card-2-light.png",
+          "suggestedCaption": "43% of enterprise marketing teams now use AI to generate at least some of their ad creative, up from just 8% two years earlier. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-05",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "43% of enterprise marketing teams now use AI to generate at least some of their ad creative, up from just 8% two years earlier.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.zocket.com/blog/state-of-ai-ad-creation",
+          "file": "generated/2026-12-06T03-31-24-530Z/card-2-dark.png",
+          "suggestedCaption": "43% of enterprise marketing teams now use AI to generate at least some of their ad creative, up from just 8% two years earlier. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
