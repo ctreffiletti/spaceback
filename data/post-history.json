@@ -199,10 +199,18 @@
     {
       "id": "f-05",
       "date": "2026-12-06"
+    },
+    {
+      "id": "f-03",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "f-06",
+      "date": "2026-12-09"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1707,6 +1715,70 @@
           "sourceUrl": "https://www.zocket.com/blog/state-of-ai-ad-creation",
           "file": "generated/2026-12-06T03-31-24-530Z/card-2-dark.png",
           "suggestedCaption": "43% of enterprise marketing teams now use AI to generate at least some of their ad creative, up from just 8% two years earlier. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-09T03-32-23-255Z",
+      "createdAt": "2026-12-09T03:32:25.317Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "f-03",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "High-quality creative delivers up to 4.7x higher ROI than average creative.",
+          "author": null,
+          "source": "WARC & Kantar, \"Top-quality creative quadruples your profit\"",
+          "sourceUrl": "https://www.warc.com/content/feed/top-quality-creative-quadruples-your-profit/en-GB/7840",
+          "file": "generated/2026-12-09T03-32-23-255Z/card-1-light.png",
+          "suggestedCaption": "High-quality creative delivers up to 4.7x higher ROI than average creative. (Source: WARC & Kantar, \"Top-quality creative quadruples your profit\")"
+        },
+        {
+          "itemId": "f-03",
+          "theme": "facts",
+          "campaign": "targeting",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "High-quality creative delivers up to 4.7x higher ROI than average creative.",
+          "author": null,
+          "source": "WARC & Kantar, \"Top-quality creative quadruples your profit\"",
+          "sourceUrl": "https://www.warc.com/content/feed/top-quality-creative-quadruples-your-profit/en-GB/7840",
+          "file": "generated/2026-12-09T03-32-23-255Z/card-1-dark.png",
+          "suggestedCaption": "High-quality creative delivers up to 4.7x higher ROI than average creative. (Source: WARC & Kantar, \"Top-quality creative quadruples your profit\")"
+        },
+        {
+          "itemId": "f-06",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "58% of marketers are using generative AI for content production.",
+          "author": null,
+          "source": "Gartner survey (October), as reported by eMarketer",
+          "sourceUrl": "https://www.emarketer.com/content/ai-coming-your-creative-team-first--marketers-say",
+          "file": "generated/2026-12-09T03-32-23-255Z/card-2-light.png",
+          "suggestedCaption": "58% of marketers are using generative AI for content production. (Source: Gartner survey (October), as reported by eMarketer)"
+        },
+        {
+          "itemId": "f-06",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "58% of marketers are using generative AI for content production.",
+          "author": null,
+          "source": "Gartner survey (October), as reported by eMarketer",
+          "sourceUrl": "https://www.emarketer.com/content/ai-coming-your-creative-team-first--marketers-say",
+          "file": "generated/2026-12-09T03-32-23-255Z/card-2-dark.png",
+          "suggestedCaption": "58% of marketers are using generative AI for content production. (Source: Gartner survey (October), as reported by eMarketer)"
         }
       ]
     }
