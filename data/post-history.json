@@ -207,10 +207,18 @@
     {
       "id": "f-06",
       "date": "2026-12-09"
+    },
+    {
+      "id": "q-01",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "f-07",
+      "date": "2026-12-12"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1779,6 +1787,70 @@
           "sourceUrl": "https://www.emarketer.com/content/ai-coming-your-creative-team-first--marketers-say",
           "file": "generated/2026-12-09T03-32-23-255Z/card-2-dark.png",
           "suggestedCaption": "58% of marketers are using generative AI for content production. (Source: Gartner survey (October), as reported by eMarketer)"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-12T03-33-21-527Z",
+      "createdAt": "2026-12-12T03:33:23.582Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-01",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "If it doesn't sell, it isn't creative.",
+          "author": "David Ogilvy",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-12T03-33-21-527Z/card-1-light.png",
+          "suggestedCaption": "\"If it doesn't sell, it isn't creative.\" — David Ogilvy"
+        },
+        {
+          "itemId": "q-01",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "If it doesn't sell, it isn't creative.",
+          "author": "David Ogilvy",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-12T03-33-21-527Z/card-1-dark.png",
+          "suggestedCaption": "\"If it doesn't sell, it isn't creative.\" — David Ogilvy"
+        },
+        {
+          "itemId": "f-07",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "86% of advertising buyers are using or plan to use generative AI to build video ad creative.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://lumalabs.ai/news/ai-powered-advertising-campaign-statistics",
+          "file": "generated/2026-12-12T03-33-21-527Z/card-2-light.png",
+          "suggestedCaption": "86% of advertising buyers are using or plan to use generative AI to build video ad creative. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-07",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "86% of advertising buyers are using or plan to use generative AI to build video ad creative.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://lumalabs.ai/news/ai-powered-advertising-campaign-statistics",
+          "file": "generated/2026-12-12T03-33-21-527Z/card-2-dark.png",
+          "suggestedCaption": "86% of advertising buyers are using or plan to use generative AI to build video ad creative. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
