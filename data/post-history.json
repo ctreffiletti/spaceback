@@ -215,10 +215,18 @@
     {
       "id": "f-07",
       "date": "2026-12-12"
+    },
+    {
+      "id": "c-02",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "f-08",
+      "date": "2026-12-15"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1851,6 +1859,70 @@
           "sourceUrl": "https://lumalabs.ai/news/ai-powered-advertising-campaign-statistics",
           "file": "generated/2026-12-12T03-33-21-527Z/card-2-dark.png",
           "suggestedCaption": "86% of advertising buyers are using or plan to use generative AI to build video ad creative. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-15T03-34-24-183Z",
+      "createdAt": "2026-12-15T03:34:26.414Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "c-02",
+          "theme": "creativity",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "The most effective ad in the world is still, first, a good idea.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-15T03-34-24-183Z/card-1-light.png",
+          "suggestedCaption": "\"The most effective ad in the world is still, first, a good idea.\" — Spaceback"
+        },
+        {
+          "itemId": "c-02",
+          "theme": "creativity",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "The most effective ad in the world is still, first, a good idea.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-15T03-34-24-183Z/card-1-dark.png",
+          "suggestedCaption": "\"The most effective ad in the world is still, first, a good idea.\" — Spaceback"
+        },
+        {
+          "itemId": "f-08",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "Marketers using generative AI for creative report saving 5+ hours a week, with AI-assisted production cutting time-to-launch by about 30%.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.digitalapplied.com/blog/ai-marketing-statistics-2026-adoption-data-points",
+          "file": "generated/2026-12-15T03-34-24-183Z/card-2-light.png",
+          "suggestedCaption": "Marketers using generative AI for creative report saving 5+ hours a week, with AI-assisted production cutting time-to-launch by about 30%. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-08",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Marketers using generative AI for creative report saving 5+ hours a week, with AI-assisted production cutting time-to-launch by about 30%.",
+          "author": null,
+          "source": "Industry survey, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.digitalapplied.com/blog/ai-marketing-statistics-2026-adoption-data-points",
+          "file": "generated/2026-12-15T03-34-24-183Z/card-2-dark.png",
+          "suggestedCaption": "Marketers using generative AI for creative report saving 5+ hours a week, with AI-assisted production cutting time-to-launch by about 30%. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
