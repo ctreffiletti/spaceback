@@ -223,10 +223,18 @@
     {
       "id": "f-08",
       "date": "2026-12-15"
+    },
+    {
+      "id": "q-02",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "f-09",
+      "date": "2026-12-18"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1923,6 +1931,70 @@
           "sourceUrl": "https://www.digitalapplied.com/blog/ai-marketing-statistics-2026-adoption-data-points",
           "file": "generated/2026-12-15T03-34-24-183Z/card-2-dark.png",
           "suggestedCaption": "Marketers using generative AI for creative report saving 5+ hours a week, with AI-assisted production cutting time-to-launch by about 30%. (Source: Industry survey, widely cited (verify primary source before client-facing use))"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-18T03-35-27-449Z",
+      "createdAt": "2026-12-18T03:35:29.440Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-02",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "Nobody counts the number of ads you run; they just remember the impression you make.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-18T03-35-27-449Z/card-1-light.png",
+          "suggestedCaption": "\"Nobody counts the number of ads you run; they just remember the impression you make.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "q-02",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "Nobody counts the number of ads you run; they just remember the impression you make.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-18T03-35-27-449Z/card-1-dark.png",
+          "suggestedCaption": "\"Nobody counts the number of ads you run; they just remember the impression you make.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "f-09",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "Top-performing ads lose roughly 38% of their effectiveness after just 5 weeks running unchanged.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-18T03-35-27-449Z/card-2-light.png",
+          "suggestedCaption": "Top-performing ads lose roughly 38% of their effectiveness after just 5 weeks running unchanged. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-09",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Top-performing ads lose roughly 38% of their effectiveness after just 5 weeks running unchanged.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-18T03-35-27-449Z/card-2-dark.png",
+          "suggestedCaption": "Top-performing ads lose roughly 38% of their effectiveness after just 5 weeks running unchanged. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
