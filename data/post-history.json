@@ -231,10 +231,18 @@
     {
       "id": "f-09",
       "date": "2026-12-18"
+    },
+    {
+      "id": "q-03",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "f-10",
+      "date": "2026-12-21"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -1995,6 +2003,70 @@
           "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
           "file": "generated/2026-12-18T03-35-27-449Z/card-2-dark.png",
           "suggestedCaption": "Top-performing ads lose roughly 38% of their effectiveness after just 5 weeks running unchanged. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-21T03-36-47-528Z",
+      "createdAt": "2026-12-21T03:36:49.215Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-03",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "It took a nation to put a man on the moon, but it takes only one man to create a great ad.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-21T03-36-47-528Z/card-1-light.png",
+          "suggestedCaption": "\"It took a nation to put a man on the moon, but it takes only one man to create a great ad.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "q-03",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "It took a nation to put a man on the moon, but it takes only one man to create a great ad.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-21T03-36-47-528Z/card-1-dark.png",
+          "suggestedCaption": "\"It took a nation to put a man on the moon, but it takes only one man to create a great ad.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "f-10",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "When creative fatigue goes unaddressed, average cost-per-acquisition can rise as much as 40% within two weeks.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-21T03-36-47-528Z/card-2-light.png",
+          "suggestedCaption": "When creative fatigue goes unaddressed, average cost-per-acquisition can rise as much as 40% within two weeks. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-10",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "When creative fatigue goes unaddressed, average cost-per-acquisition can rise as much as 40% within two weeks.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-21T03-36-47-528Z/card-2-dark.png",
+          "suggestedCaption": "When creative fatigue goes unaddressed, average cost-per-acquisition can rise as much as 40% within two weeks. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
