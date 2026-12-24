@@ -1,14 +1,6 @@
 {
   "usedLog": [
     {
-      "id": "f-01",
-      "date": "2026-10-01"
-    },
-    {
-      "id": "q-01",
-      "date": "2026-10-01"
-    },
-    {
       "id": "f-02",
       "date": "2026-10-01"
     },
@@ -239,10 +231,18 @@
     {
       "id": "f-10",
       "date": "2026-12-21"
+    },
+    {
+      "id": "q-04",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "f-11",
+      "date": "2026-12-24"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -2067,6 +2067,70 @@
           "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
           "file": "generated/2026-12-21T03-36-47-528Z/card-2-dark.png",
           "suggestedCaption": "When creative fatigue goes unaddressed, average cost-per-acquisition can rise as much as 40% within two weeks. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-24T03-38-04-772Z",
+      "createdAt": "2026-12-24T03:38:06.674Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-04",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "An idea can turn to dust or magic, depending on the talent that rubs against it.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-24T03-38-04-772Z/card-1-light.png",
+          "suggestedCaption": "\"An idea can turn to dust or magic, depending on the talent that rubs against it.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "q-04",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "An idea can turn to dust or magic, depending on the talent that rubs against it.",
+          "author": "Bill Bernbach",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-24T03-38-04-772Z/card-1-dark.png",
+          "suggestedCaption": "\"An idea can turn to dust or magic, depending on the talent that rubs against it.\" — Bill Bernbach"
+        },
+        {
+          "itemId": "f-11",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "light",
+          "text": "A steady cadence of 3 to 5 new creative variations a week can extend an ad's effective lifespan from 10-14 days to 21-30 days.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-24T03-38-04-772Z/card-2-light.png",
+          "suggestedCaption": "A steady cadence of 3 to 5 new creative variations a week can extend an ad's effective lifespan from 10-14 days to 21-30 days. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
+        },
+        {
+          "itemId": "f-11",
+          "theme": "facts",
+          "campaign": "impression",
+          "type": "fact",
+          "template": "statement",
+          "variant": "dark",
+          "text": "A steady cadence of 3 to 5 new creative variations a week can extend an ad's effective lifespan from 10-14 days to 21-30 days.",
+          "author": null,
+          "source": "Ad-tech industry analysis, widely cited (verify primary source before client-facing use)",
+          "sourceUrl": "https://www.darkroomagency.com/observatory/creative-fatigue-performance-testing-framework",
+          "file": "generated/2026-12-24T03-38-04-772Z/card-2-dark.png",
+          "suggestedCaption": "A steady cadence of 3 to 5 new creative variations a week can extend an ad's effective lifespan from 10-14 days to 21-30 days. (Source: Ad-tech industry analysis, widely cited (verify primary source before client-facing use))"
         }
       ]
     }
