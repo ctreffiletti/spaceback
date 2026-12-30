@@ -1,14 +1,6 @@
 {
   "usedLog": [
     {
-      "id": "f-03",
-      "date": "2026-10-01"
-    },
-    {
-      "id": "b-02",
-      "date": "2026-10-01"
-    },
-    {
       "id": "f-04",
       "date": "2026-10-01"
     },
@@ -239,10 +231,18 @@
     {
       "id": "ai-02",
       "date": "2026-12-27"
+    },
+    {
+      "id": "q-06",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "b-01",
+      "date": "2026-12-30"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": false,
+  "lastQuoteTemplateWasClassic": true,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -2195,6 +2195,70 @@
           "sourceUrl": null,
           "file": "generated/2026-12-27T03-39-32-086Z/card-2-dark.png",
           "suggestedCaption": "\"AI's biggest gift to creative teams isn't speed — it's room to try the idea that would've never made the cut before.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2026-12-30T03-40-45-609Z",
+      "createdAt": "2026-12-30T03:40:47.986Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "q-06",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.",
+          "author": "Leo Burnett",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-30T03-40-45-609Z/card-1-light.png",
+          "suggestedCaption": "\"Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.\" — Leo Burnett"
+        },
+        {
+          "itemId": "q-06",
+          "theme": "creative-performance",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.",
+          "author": "Leo Burnett",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-30T03-40-45-609Z/card-1-dark.png",
+          "suggestedCaption": "\"Make it simple. Make it memorable. Make it inviting to look at. Make it fun to read.\" — Leo Burnett"
+        },
+        {
+          "itemId": "b-01",
+          "theme": "ai-creative",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "classic",
+          "variant": "light",
+          "text": "AI gives creative teams more time for the one thing a model can't do: have the idea in the first place.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-30T03-40-45-609Z/card-2-light.png",
+          "suggestedCaption": "\"AI gives creative teams more time for the one thing a model can't do: have the idea in the first place.\" — Spaceback"
+        },
+        {
+          "itemId": "b-01",
+          "theme": "ai-creative",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "classic",
+          "variant": "dark",
+          "text": "AI gives creative teams more time for the one thing a model can't do: have the idea in the first place.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2026-12-30T03-40-45-609Z/card-2-dark.png",
+          "suggestedCaption": "\"AI gives creative teams more time for the one thing a model can't do: have the idea in the first place.\" — Spaceback"
         }
       ]
     }
