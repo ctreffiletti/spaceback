@@ -1,14 +1,6 @@
 {
   "usedLog": [
     {
-      "id": "f-04",
-      "date": "2026-10-01"
-    },
-    {
-      "id": "b-03",
-      "date": "2026-10-01"
-    },
-    {
       "id": "ai-03",
       "date": "2026-10-01"
     },
@@ -239,10 +231,18 @@
     {
       "id": "b-01",
       "date": "2026-12-30"
+    },
+    {
+      "id": "ai-03",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "b-02",
+      "date": "2027-01-02"
     }
   ],
   "lastQuoteThemeIndex": 1,
-  "lastQuoteTemplateWasClassic": true,
+  "lastQuoteTemplateWasClassic": false,
   "batches": [
     {
       "batchId": "2026-10-01T01-40-06-481Z",
@@ -2259,6 +2259,70 @@
           "sourceUrl": null,
           "file": "generated/2026-12-30T03-40-45-609Z/card-2-dark.png",
           "suggestedCaption": "\"AI gives creative teams more time for the one thing a model can't do: have the idea in the first place.\" — Spaceback"
+        }
+      ]
+    },
+    {
+      "batchId": "2027-01-02T03-42-02-531Z",
+      "createdAt": "2027-01-02T03:42:04.434Z",
+      "format": "1080x1350",
+      "status": "pending",
+      "items": [
+        {
+          "itemId": "ai-03",
+          "theme": "ai-creative",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "The teams getting the most out of AI aren't replacing their creatives — they're giving them more time to create.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2027-01-02T03-42-02-531Z/card-1-light.png",
+          "suggestedCaption": "\"The teams getting the most out of AI aren't replacing their creatives — they're giving them more time to create.\" — Spaceback"
+        },
+        {
+          "itemId": "ai-03",
+          "theme": "ai-creative",
+          "campaign": "targeting",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "The teams getting the most out of AI aren't replacing their creatives — they're giving them more time to create.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2027-01-02T03-42-02-531Z/card-1-dark.png",
+          "suggestedCaption": "\"The teams getting the most out of AI aren't replacing their creatives — they're giving them more time to create.\" — Spaceback"
+        },
+        {
+          "itemId": "b-02",
+          "theme": "creative-fatigue",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "light",
+          "text": "Fresh creative keeps paying off — a steady stream of new ideas is what keeps an audience leaning in.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2027-01-02T03-42-02-531Z/card-2-light.png",
+          "suggestedCaption": "\"Fresh creative keeps paying off — a steady stream of new ideas is what keeps an audience leaning in.\" — Spaceback"
+        },
+        {
+          "itemId": "b-02",
+          "theme": "creative-fatigue",
+          "campaign": "impression",
+          "type": "quote",
+          "template": "statement",
+          "variant": "dark",
+          "text": "Fresh creative keeps paying off — a steady stream of new ideas is what keeps an audience leaning in.",
+          "author": "Spaceback",
+          "source": null,
+          "sourceUrl": null,
+          "file": "generated/2027-01-02T03-42-02-531Z/card-2-dark.png",
+          "suggestedCaption": "\"Fresh creative keeps paying off — a steady stream of new ideas is what keeps an audience leaning in.\" — Spaceback"
         }
       ]
     }
